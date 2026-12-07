@@ -1,0 +1,1 @@
+<template><div class="not-found"><span class="error-code">404</span><h1>Không tìm thấy trang</h1><p>Đường dẫn bạn truy cập không tồn tại hoặc liên hệ đã bị xóa.</p><router-link class="btn btn-primary" to="/"><i class="fas fa-home"></i> Về danh bạ</router-link></div></template>

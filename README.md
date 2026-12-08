@@ -9,7 +9,7 @@ npm install
 npm run dev
 ```
 
-The development server listens on `http://localhost:3001/` and proxies `/api` requests to `http://localhost:3000/`. Start the companion backend and MongoDB before using persistent data.
+The development server listens on `http://localhost:3001/` and proxies `/api` requests to `http://localhost:3203/`. Start the companion backend and MongoDB before using persistent data.
 
 ## Features
 
